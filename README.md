@@ -22,7 +22,7 @@ Prerequisites
 Installation
 
 1. Clone this repository or download the source files:bash
-git clone https://github.com
+git clone https://github.com/Sdprasad77/Syntecxhub_SQL_Injection_Scanner.git
 cd Syntecxhub_SQL_Injection_Scanner
 Use code with caution.
 2. Install the required Python libraries:bash
